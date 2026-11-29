@@ -39,6 +39,9 @@ export function SiteFooter() {
               <Link href="/#packages" className="text-left text-textMuted font-light hover:text-primary transition-colors">
                 Packages
               </Link>
+              <Link href="/insights" className="text-left text-textMuted font-light hover:text-primary transition-colors">
+                Insights
+              </Link>
               <Link
                 href="/#request-quote"
                 className="text-left text-textMuted font-light hover:text-primary transition-colors"

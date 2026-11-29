@@ -7,10 +7,10 @@ import { getPhotoCategories } from "@/lib/photo-categories"
 import { buildServicePageJsonLd } from "@/lib/structured-data"
 
 const description =
-  "Professional photography for hotels, restaurants, resorts and brands in Vietnam. Food, hospitality, events and commercial photography."
+  "Commercial and hotel photographer based in Hoi An and Da Nang. Resort, restaurant and hospitality photography for brands across Vietnam."
 
 export const metadata: Metadata = {
-  title: "Commercial & Hospitality Photography Vietnam",
+  title: "Commercial & Hotel Photographer in Vietnam",
   description,
   alternates: {
     canonical: "/photography",
@@ -61,14 +61,21 @@ export default function PhotographyPage() {
               experience it themselves.
             </p>
             <p>
-              GMG Visual provides professional photography for hotels, resorts, restaurants, events and businesses.
-              From food and hospitality photography to portraits and commercial imagery, we create visual content
-              designed to showcase your identity, communicate quality and strengthen your digital presence.
+              GMG Visual is a commercial photographer specializing in hospitality photography. Whether you run a
+              boutique hotel, a resort or a restaurant, we create visual content designed to showcase your identity,
+              communicate quality and strengthen your digital presence.
             </p>
             <p>
-              Based in Hoi An and Da Nang, Vietnam, we work with businesses and brands across different industries and
-              destinations on hotel photography, resort photography, restaurant photography, event photography and
-              portrait photography.
+              Based in Hoi An and Da Nang, Central Vietnam, we work as a hotel and resort photographer for
+              businesses and brands across different industries and destinations, with particular experience in
+              food, restaurant, event and portrait photography.
+            </p>
+            <p>
+              For more on how imagery helps a property stand out, read our guide to{" "}
+              <Link href="/insights/hotel-photography-in-vietnam" className="underline hover:text-primary transition-colors">
+                hotel photography in Vietnam
+              </Link>
+              .
             </p>
           </>
         }

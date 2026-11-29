@@ -12,6 +12,7 @@ const navItems = [
   { label: "Google Maps & Tours", href: "/google-maps-tours" },
   { label: "Websites", href: "/websites" },
   { label: "Packages", href: "/packages" },
+  { label: "Insights", href: "/insights" },
   { label: "About", href: "/#about" },
 ]
 
@@ -22,6 +23,7 @@ const mobileNavItems = [
   { label: "Google Maps & Tours", href: "/google-maps-tours" },
   { label: "Websites", href: "/websites" },
   { label: "Packages", href: "/packages" },
+  { label: "Insights", href: "/insights" },
   { label: "About", href: "/#about" },
   { label: "Contact", href: "/#request-quote" },
 ]
