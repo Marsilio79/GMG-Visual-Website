@@ -41,3 +41,65 @@ export function buildServicePageJsonLd({ name, description, path }: ServicePageS
     ],
   }
 }
+
+export function buildInsightsIndexJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
+          { "@type": "ListItem", position: 2, name: "Insights", item: `${siteUrl}/insights` },
+        ],
+      },
+    ],
+  }
+}
+
+interface ArticlePageSchemaInput {
+  title: string
+  description: string
+  slug: string
+  imagePath: string
+  datePublished: string
+  authorName: string
+}
+
+export function buildArticleJsonLd({
+  title,
+  description,
+  slug,
+  imagePath,
+  datePublished,
+  authorName,
+}: ArticlePageSchemaInput) {
+  const pageUrl = `${siteUrl}/insights/${slug}`
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": `${pageUrl}#article`,
+        headline: title,
+        description,
+        url: pageUrl,
+        mainEntityOfPage: pageUrl,
+        image: `${siteUrl}${imagePath}`,
+        datePublished,
+        dateModified: datePublished,
+        author: { "@type": "Person", name: authorName },
+        publisher: { "@id": `${siteUrl}/#business` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
+          { "@type": "ListItem", position: 2, name: "Insights", item: `${siteUrl}/insights` },
+          { "@type": "ListItem", position: 3, name: title, item: pageUrl },
+        ],
+      },
+    ],
+  }
+}

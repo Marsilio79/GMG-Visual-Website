@@ -6,10 +6,10 @@ import { MarketingPageLayout } from "@/components/marketing-page-layout"
 import { buildServicePageJsonLd } from "@/lib/structured-data"
 
 const description =
-  "Photography, video production, social media content, virtual tours and website creation under one roof. One creative partner for your business."
+  "Hotel photography and videography, hospitality content creation and commercial content production, all under one roof. Creative production services for hotels across Vietnam."
 
 export const metadata: Metadata = {
-  title: "All-in-One Creative Services & Content Packages",
+  title: "Hotel Content Production & Creative Packages",
   description,
   alternates: {
     canonical: "/packages",
@@ -58,16 +58,32 @@ export default function PackagesPage() {
               another headache.
             </p>
             <p>
-              GMG Visual brings photography, videography, social media content, 360° virtual tours and website
-              creation together under one roof. Instead of coordinating multiple professionals, managing different
-              schedules and dealing with disconnected services, you have one creative partner who takes care of your
-              visual content and digital presence.
+              GMG Visual brings hotel photography and videography, hospitality content creation, 360° virtual tours
+              and website creation together under one roof. Instead of coordinating multiple suppliers, managing
+              different schedules and dealing with disconnected services, you have one creative production partner
+              who takes care of your hotel content production, visual content and digital presence.
             </p>
             <p>
-              From a complete visual launch to ongoing monthly content production, we bring everything together in one
-              coordinated solution.
+              From a complete visual launch to ongoing monthly commercial content production, we bring everything
+              together in one coordinated solution, backed by creative production services built specifically for
+              hotels, resorts and hospitality brands.
             </p>
             <p>One partner. One creative direction. Everything your business needs to be seen.</p>
+            <p>
+              Read more on{" "}
+              <Link href="/insights/hotel-photography-in-vietnam" className="underline hover:text-primary transition-colors">
+                hotel photography
+              </Link>
+              ,{" "}
+              <Link href="/insights/hotel-video-production-vietnam" className="underline hover:text-primary transition-colors">
+                hotel video production
+              </Link>{" "}
+              and{" "}
+              <Link href="/insights/360-virtual-tours-for-hotels" className="underline hover:text-primary transition-colors">
+                360° virtual tours
+              </Link>{" "}
+              in our Insights section.
+            </p>
           </>
         }
       >

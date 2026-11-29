@@ -8,9 +8,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { videoCategories } from "@/lib/videos"
 import { buildServicePageJsonLd } from "@/lib/structured-data"
 
-const title = "Commercial Videography & Video Production"
+const title = "Commercial & Hotel Videographer in Vietnam"
 const description =
-  "Professional video production in Vietnam for hotels, resorts, restaurants and brands. Reels, TikTok videos and social media content."
+  "Commercial and hotel videographer based in Hoi An and Da Nang. A video production company creating promotional videos, Reels and social content across Vietnam."
 
 export const metadata: Metadata = {
   title,
@@ -58,18 +58,27 @@ export default function VideographyPage() {
         intro={
           <>
             <p>
-              GMG Visual creates professional video content for hotels, resorts, restaurants, businesses and brands.
-              From corporate films and promotional videos to Instagram Reels, TikTok videos and short-form social media
-              content, we turn ideas, places and experiences into engaging visual stories.
+              GMG Visual is a commercial videographer and video production company creating professional video
+              content for hotels, resorts, restaurants, businesses and brands. From corporate films and promotional
+              video production to Instagram Reels, TikTok videos and short-form social media content, we turn ideas,
+              places and experiences into engaging visual stories.
             </p>
             <p>
               Whether you need a brand film, a promotional campaign or a consistent flow of monthly video content for
               your social media channels, we handle the production from concept to final edit.
             </p>
             <p>
-              Based in Hoi An and Da Nang, Vietnam, we work with local and international clients on commercial video
-              production, corporate videography, hotel and resort videography and event videography that captures
-              attention, communicates your identity and helps your business connect with its audience.
+              Based in Hoi An and Da Nang, Central Vietnam, our hotel videographer and event videography team works
+              with local and international clients on commercial video production, corporate videography, hotel and
+              resort videography and promotional video production that captures attention, communicates your
+              identity and helps your business connect with its audience.
+            </p>
+            <p>
+              For more on how video content supports hotel marketing, read our guide to{" "}
+              <Link href="/insights/hotel-video-production-vietnam" className="underline hover:text-primary transition-colors">
+                hotel video production in Vietnam
+              </Link>
+              .
             </p>
           </>
         }

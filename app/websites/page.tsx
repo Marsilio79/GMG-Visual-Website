@@ -8,10 +8,10 @@ import { websiteProjects } from "@/lib/websites"
 import { buildServicePageJsonLd } from "@/lib/structured-data"
 
 const description =
-  "Modern website design for hotels, restaurants, resorts and businesses. Professional websites built to showcase your brand and services."
+  "Hotel website designer based in Vietnam. Hospitality website design for hotels, resorts and restaurants, built to showcase your brand and services."
 
 export const metadata: Metadata = {
-  title: "Website Design for Hotels & Businesses",
+  title: "Website Designer for Hotels & Hospitality Brands",
   description,
   alternates: {
     canonical: "/websites",
@@ -60,13 +60,22 @@ export default function WebsitesPage() {
               who you are, showcase what you offer and make it easy for people to get in touch.
             </p>
             <p>
-              GMG Visual creates modern websites for hotels, restaurants, hospitality businesses and brands. Combining
-              visual storytelling, photography, video and thoughtful custom business website design, we build digital
-              experiences that present your business professionally and help turn visitors into potential customers.
+              GMG Visual is a website designer and web designer creating modern websites for hotels, restaurants,
+              hospitality businesses and brands. As a specialist in hotel website design, resort website design and
+              restaurant website design, we combine visual storytelling, photography, video and thoughtful design to
+              build digital experiences that present your business professionally and help turn visitors into
+              potential customers.
             </p>
             <p>
               Based in Vietnam, we work with businesses looking to strengthen their digital presence locally and
-              internationally through professional, hospitality-focused website design and development.
+              internationally through professional, hospitality website design and development.
+            </p>
+            <p>
+              Looking for websites, photography and video together?{" "}
+              <Link href="/packages" className="underline hover:text-primary transition-colors">
+                Explore our all-in-one creative packages
+              </Link>
+              .
             </p>
           </>
         }

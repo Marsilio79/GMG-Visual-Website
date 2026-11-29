@@ -7,9 +7,9 @@ import { MarketingPageLayout } from "@/components/marketing-page-layout"
 import { googleMaps360Photos, virtualTourProjects, type VirtualTourProject } from "@/lib/virtual-tours"
 import { buildServicePageJsonLd } from "@/lib/structured-data"
 
-const title = "Google Maps 360° Photography & Virtual Tours"
+const title = "Google Maps 360° Photographer & Virtual Tour Company"
 const description =
-  "Showcase your business on Google Maps with professional 360° photography and immersive virtual tours for hotels, restaurants and commercial spaces."
+  "Google Street View photographer and 360° virtual tour company based in Hoi An and Da Nang. Hotel virtual tours and Google Maps 360 photography across Vietnam."
 
 export const metadata: Metadata = {
   title,
@@ -88,15 +88,26 @@ export default function GoogleMapsToursPage() {
           <>
             <p>Let people explore your business before they arrive.</p>
             <p>
-              GMG Visual creates professional 360° photography and immersive virtual tours that help hotels,
-              restaurants, resorts and businesses showcase their spaces online. With Google Maps 360° photography,
-              Google Street View photography and custom virtual tour solutions, your visitors can discover your
-              location, explore its atmosphere and get a better understanding of the experience you offer.
+              GMG Visual is a 360 photographer and virtual tour company creating professional 360° photography and
+              immersive 360 virtual tours that help hotels, restaurants, resorts and businesses showcase their
+              spaces online. With Google Maps 360 photography, Google Street View photography and custom virtual
+              tour solutions, your visitors can discover your location, explore its atmosphere and get a better
+              understanding of the experience you offer.
             </p>
             <p>
-              Based in Hoi An and Da Nang, Vietnam, we help businesses improve their Google Business Profile and online
-              visibility through hotel virtual tours, restaurant virtual tours and other interactive, custom business
-              virtual tours.
+              Based in Hoi An and Da Nang, Central Vietnam, we help businesses improve their Google Business Profile
+              and online visibility through hotel virtual tours, restaurant virtual tours and other interactive,
+              custom business virtual tours.
+            </p>
+            <p>
+              To learn why this matters for hospitality businesses, read our guide to{" "}
+              <Link
+                href="/insights/360-virtual-tours-for-hotels"
+                className="underline hover:text-primary transition-colors"
+              >
+                why hotels and resorts need a 360° virtual tour
+              </Link>
+              .
             </p>
           </>
         }

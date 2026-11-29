@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next"
+import { insightArticles } from "@/lib/insights"
 
 const siteUrl = "https://gmgvisual.com"
 
@@ -60,5 +61,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      url: `${siteUrl}/insights`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.7,
+    },
+    ...insightArticles.map((article) => ({
+      url: `${siteUrl}/insights/${article.slug}`,
+      lastModified: new Date(article.publishedAt),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
   ]
 }
