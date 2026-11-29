@@ -61,15 +61,14 @@ export default function PhotographyPage() {
               experience it themselves.
             </p>
             <p>
-              GMG Visual is a commercial photographer providing professional photography for hotels, resorts,
-              restaurants, events and businesses. As a hotel photographer, resort photographer, restaurant
-              photographer and food photographer, we create visual content designed to showcase your identity,
+              GMG Visual is a commercial photographer specializing in hospitality photography. Whether you run a
+              boutique hotel, a resort or a restaurant, we create visual content designed to showcase your identity,
               communicate quality and strengthen your digital presence.
             </p>
             <p>
-              Based in Hoi An and Da Nang, Central Vietnam, we work with businesses and brands across different
-              industries and destinations on hospitality photography, hotel photography, resort photography,
-              restaurant photography, event photography and portrait photography.
+              Based in Hoi An and Da Nang, Central Vietnam, we work as a hotel and resort photographer for
+              businesses and brands across different industries and destinations, with particular experience in
+              food, restaurant, event and portrait photography.
             </p>
             <p>
               For more on how imagery helps a property stand out, read our guide to{" "}

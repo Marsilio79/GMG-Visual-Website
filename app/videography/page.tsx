@@ -68,10 +68,9 @@ export default function VideographyPage() {
               your social media channels, we handle the production from concept to final edit.
             </p>
             <p>
-              Based in Hoi An and Da Nang, Central Vietnam, our hotel videographer and event videography team works
-              with local and international clients on commercial video production, corporate videography, hotel and
-              resort videography and promotional video production that captures attention, communicates your
-              identity and helps your business connect with its audience.
+              Based in Hoi An and Da Nang, Central Vietnam, we work as a hotel videographer for local and
+              international clients, producing corporate films, promotional videos and event coverage that capture
+              attention, communicate your identity and help your business connect with its audience.
             </p>
             <p>
               For more on how video content supports hotel marketing, read our guide to{" "}

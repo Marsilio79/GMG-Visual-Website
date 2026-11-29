@@ -60,15 +60,14 @@ export default function WebsitesPage() {
               who you are, showcase what you offer and make it easy for people to get in touch.
             </p>
             <p>
-              GMG Visual is a website designer and web designer creating modern websites for hotels, restaurants,
-              hospitality businesses and brands. As a specialist in hotel website design, resort website design and
-              restaurant website design, we combine visual storytelling, photography, video and thoughtful design to
-              build digital experiences that present your business professionally and help turn visitors into
-              potential customers.
+              GMG Visual is a website designer creating modern websites for hotels, restaurants, hospitality
+              businesses and brands. With experience in hotel, resort and restaurant website design, we combine
+              visual storytelling, photography, video and thoughtful design to build digital experiences that
+              present your business professionally and help turn visitors into potential customers.
             </p>
             <p>
-              Based in Vietnam, we work with businesses looking to strengthen their digital presence locally and
-              internationally through professional, hospitality website design and development.
+              Based in Vietnam, we work with businesses looking to strengthen their hospitality website design and
+              digital presence, both locally and internationally.
             </p>
             <p>
               Looking for websites, photography and video together?{" "}

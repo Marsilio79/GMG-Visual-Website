@@ -88,16 +88,15 @@ export default function GoogleMapsToursPage() {
           <>
             <p>Let people explore your business before they arrive.</p>
             <p>
-              GMG Visual is a 360 photographer and virtual tour company creating professional 360° photography and
-              immersive 360 virtual tours that help hotels, restaurants, resorts and businesses showcase their
-              spaces online. With Google Maps 360 photography, Google Street View photography and custom virtual
-              tour solutions, your visitors can discover your location, explore its atmosphere and get a better
-              understanding of the experience you offer.
+              GMG Visual is a 360 photographer and virtual tour company helping hotels, restaurants, resorts and
+              businesses showcase their spaces online. Through Google Street View photography and custom tour
+              solutions, your visitors can discover your location, explore its atmosphere and get a better
+              understanding of the experience you offer before they arrive.
             </p>
             <p>
               Based in Hoi An and Da Nang, Central Vietnam, we help businesses improve their Google Business Profile
-              and online visibility through hotel virtual tours, restaurant virtual tours and other interactive,
-              custom business virtual tours.
+              and online visibility, with interactive tours built for hotels, restaurants and other hospitality
+              venues.
             </p>
             <p>
               To learn why this matters for hospitality businesses, read our guide to{" "}

@@ -6,17 +6,18 @@ import { MarketingPageLayout } from "@/components/marketing-page-layout"
 import { insightArticles } from "@/lib/insights"
 import { buildInsightsIndexJsonLd } from "@/lib/structured-data"
 
+const title = "Hospitality Photography, Video & Virtual Tour Insights"
 const description =
-  "Practical insights on hotel photography, video production and 360° virtual tours for hotels, resorts and hospitality brands in Vietnam."
+  "Articles on hospitality photography, hotel video production and 360° virtual tours, written for hotel and resort owners across Vietnam."
 
 export const metadata: Metadata = {
-  title: "Insights",
+  title,
   description,
   alternates: {
     canonical: "/insights",
   },
   openGraph: {
-    title: "Insights",
+    title,
     description,
     url: "/insights",
     siteName: "GMG Visual",
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Insights",
+    title,
     description,
     images: ["/gmgvisual-v02-assets/graphok.jpg"],
   },
