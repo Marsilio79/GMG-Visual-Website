@@ -48,24 +48,6 @@ const jsonLd = buildServicePageJsonLd({
   path: "/videography",
 })
 
-const selectedProjects = [
-  {
-    title: "Chops",
-    description:
-      "We've worked with Chops across several projects, including the Capichi & Chops and Chops Burger advertising videos and event coverage filmed in Hanoi — an example of the ongoing relationships we build over multiple productions.",
-  },
-  {
-    title: "Em's Bakery",
-    description:
-      "A promotional video produced for Em's Bakery, part of our advertising and promotional work for food and hospitality brands.",
-  },
-  {
-    title: "Syse Restaurant",
-    description:
-      "A promotional video produced for Syse Restaurant, part of our advertising and promotional work for restaurants and food businesses.",
-  },
-]
-
 export default function VideographyPage() {
   return (
     <>
@@ -152,28 +134,6 @@ export default function VideographyPage() {
                   <div className="p-6 flex-1">
                     <h3 className="text-xl font-light text-textPrimary">{video.title}</h3>
                   </div>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-
-        {/* Selected Projects */}
-        <div className="mb-12 md:mb-20">
-          <h2 className="font-heading text-xl sm:text-2xl font-medium tracking-wide text-textPrimary mb-8 md:mb-12 text-center">
-            SELECTED PROJECTS
-          </h2>
-          <div className="text-center mb-8 md:mb-12">
-            <p className="text-textMuted font-light text-lg max-w-4xl mx-auto leading-relaxed">
-              A closer look at a few projects from our advertising and promotional work.
-            </p>
-          </div>
-          <div className="grid md:grid-cols-3 gap-4 md:gap-8">
-            {selectedProjects.map((project) => (
-              <Card key={project.title} className="border-0 shadow-lg h-full">
-                <CardContent className="p-6">
-                  <h3 className="text-xl font-light text-textPrimary mb-2">{project.title}</h3>
-                  <p className="text-textMuted font-light">{project.description}</p>
                 </CardContent>
               </Card>
             ))}
