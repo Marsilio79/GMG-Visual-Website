@@ -73,6 +73,11 @@ export default function VideographyPage() {
               attention, communicate your identity and help your business connect with its audience.
             </p>
             <p>
+              Our portfolio brings together commercial and hospitality projects alongside advertising, event
+              coverage, music videos and short-form content. Each production is shaped around the story, audience
+              and platform, whether the goal is to present a property, promote a brand or document an event.
+            </p>
+            <p>
               For more on how video content supports hotel marketing, read our guide to{" "}
               <Link href="/insights/hotel-video-production-vietnam" className="underline hover:text-primary transition-colors">
                 hotel video production in Vietnam
@@ -82,6 +87,17 @@ export default function VideographyPage() {
           </>
         }
       >
+        <section className="mb-12 md:mb-16 max-w-4xl mx-auto text-center">
+          <h2 className="font-heading text-xl sm:text-2xl font-medium tracking-wide text-textPrimary mb-4">
+            SELECTED VIDEO WORK
+          </h2>
+          <p className="text-textMuted font-light text-lg leading-relaxed">
+            Explore a selection of projects across commercial video production, hospitality, advertising, events
+            and music. The work below offers an overview of different formats and visual approaches, from longer
+            promotional films to concise social media content.
+          </p>
+        </section>
+
         {/* Showreels */}
         <div className="mb-12 md:mb-20">
           <h2 className="font-heading text-xl sm:text-2xl font-medium tracking-wide text-textPrimary mb-8 md:mb-12 text-center">
