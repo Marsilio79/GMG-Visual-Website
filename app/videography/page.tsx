@@ -58,10 +58,10 @@ export default function VideographyPage() {
         intro={
           <>
             <p>
-              GMG Visual is a commercial videographer and video production company creating professional video
-              content for hotels, resorts, restaurants, businesses and brands. From corporate films and promotional
-              video production to Instagram Reels, TikTok videos, short-form social content and music videos, we
-              turn ideas, places and experiences into engaging visual stories.
+              Looking for a commercial videographer in Vietnam? GMG Visual creates professional video content for
+              hotels, resorts, restaurants, businesses and brands. From corporate films and promotional video
+              production to Instagram Reels, TikTok videos, short-form social content and music videos, we turn
+              ideas, places and experiences into engaging visual stories.
             </p>
             <p>
               Whether you need a brand film, a promotional campaign or a consistent flow of monthly video content for
