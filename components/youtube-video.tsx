@@ -31,10 +31,14 @@ export function YouTubeVideo({
     return <YouTubeThumbnail embedId={embedId} title={title} customThumbnail={customThumbnail} />
   }
 
-  return <LazyIframe embedId={embedId} title={title} />
+  return <LazyIframe embedId={embedId} title={title} customThumbnail={customThumbnail} />
 }
 
-function LazyIframe({ embedId, title }: { embedId: string; title: string }) {
+function LazyIframe({
+  embedId,
+  title,
+  customThumbnail,
+}: { embedId: string; title: string; customThumbnail?: string }) {
   const [isVisible, setIsVisible] = useState(false)
   const [hasLoaded, setHasLoaded] = useState(false)
 
@@ -58,7 +62,7 @@ function LazyIframe({ embedId, title }: { embedId: string; title: string }) {
   }, [embedId, hasLoaded])
 
   return (
-    <div id={`video-${embedId}`} className="w-full h-full">
+    <div id={`video-${embedId}`} className="w-full h-full relative group">
       {isVisible ? (
         <iframe
           width="100%"
@@ -71,22 +75,34 @@ function LazyIframe({ embedId, title }: { embedId: string; title: string }) {
           loading="lazy"
         />
       ) : (
-        <div className="w-full h-full bg-gray-900 flex items-center justify-center">
-          <div className="text-white text-center">
-            <div className="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mb-2 mx-auto">
-              <svg className="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M8 5v14l11-7z" />
-              </svg>
-            </div>
-            <p className="text-sm">Click to load video</p>
-          </div>
-        </div>
+        <>
+          <VideoThumbnailImage embedId={embedId} title={title} customThumbnail={customThumbnail} />
+          <PlayButtonOverlay />
+        </>
       )}
     </div>
   )
 }
 
 function YouTubeThumbnail({
+  embedId,
+  title,
+  customThumbnail,
+}: { embedId: string; title: string; customThumbnail?: string }) {
+  return (
+    <Link
+      href={`https://www.youtube.com/watch?v=${embedId}`}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="block w-full h-full relative group"
+    >
+      <VideoThumbnailImage embedId={embedId} title={title} customThumbnail={customThumbnail} />
+      <PlayButtonOverlay />
+    </Link>
+  )
+}
+
+function VideoThumbnailImage({
   embedId,
   title,
   customThumbnail,
@@ -114,23 +130,23 @@ function YouTubeThumbnail({
   }
 
   return (
-    <Link
-      href={`https://www.youtube.com/watch?v=${embedId}`}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="block w-full h-full relative group"
-    >
-      <Image
-        src={thumbnailSrc || "/placeholder.svg"}
-        alt={title}
-        width={480}
-        height={270}
-        sizes="(min-width: 768px) 33vw, 100vw"
-        className="object-cover w-full h-full"
-        loading="lazy"
-        onError={customThumbnail ? undefined : handleImageError}
-        onLoad={customThumbnail ? undefined : handleImageLoad}
-      />
+    <Image
+      src={thumbnailSrc || "/placeholder.svg"}
+      alt={title}
+      width={480}
+      height={270}
+      sizes="(min-width: 768px) 33vw, 100vw"
+      className="object-cover w-full h-full"
+      loading="lazy"
+      onError={customThumbnail ? undefined : handleImageError}
+      onLoad={customThumbnail ? undefined : handleImageLoad}
+    />
+  )
+}
+
+function PlayButtonOverlay() {
+  return (
+    <>
       <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-300" />
       <div className="absolute inset-0 flex items-center justify-center">
         <div className="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
@@ -139,6 +155,6 @@ function YouTubeThumbnail({
           </svg>
         </div>
       </div>
-    </Link>
+    </>
   )
 }
